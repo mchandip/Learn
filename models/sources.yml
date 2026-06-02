@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: L1_LANDING
+    database: SLEEKMART_OMS
+    schema: L1_LANDING
+
+    tables:
+      - name: customers
+      - name: orders
